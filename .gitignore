@@ -1,0 +1,36 @@
+# Unity 编译生成的临时文件、缓存、库文件（绝对不能上传）
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Unity 包管理的本地缓存
+/[Pp]ackages/
+!/[Pp]ackages/manifest.json
+!/[Pp]ackages/packages-lock.json
+
+# IDE生成的配置文件
+.vs/
+.csproj
+.unitysln
+.sln
+.user
+.userprefs
+.idea/
+*.swp
+*.swo
+*~
+
+# 其他冗余文件
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.zip
+*.rar
+*.7z

@@ -1,0 +1,4 @@
+repository "游戏原型1@tj_unity_cb4962d181bae78a7e96@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
